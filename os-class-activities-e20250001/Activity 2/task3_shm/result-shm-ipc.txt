@@ -1,3 +1,0 @@
-Consumer: reading from shared memory 'OS-chedthameanrith'
-Consumer: message = "Hello, this is shared memory IPC!"
-Consumer: shared memory unlinked.
