@@ -1,0 +1,4 @@
+gcc -o forkchild forkchild.c
+./forkchild > result_forkchild.txt 2>&1
+ps -ef --forest | grep forkchild
+cat result_forkchild.txt
