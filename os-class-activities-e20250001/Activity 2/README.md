@@ -329,3 +329,4 @@ activity2/
 ```
 
 > **Note on screenshots:** The Linux screenshots use real command output. The Windows screenshots require a native Windows desktop session to replace the placeholders with actual `winprocess.exe` and Task Manager captures.
+----------------------------------------------------------------------------------------------------------
