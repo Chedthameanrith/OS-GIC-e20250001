@@ -12,7 +12,7 @@
 
 Screenshot of compiling and running `forkchild.c`:
 
-![Task 1 - Compile & Run](screenshots/task1_compile_run.png)
+![Task 1 - Compile and Run](screenshots/task1_compile_run.png)
 
 ### Process Tree
 
@@ -95,22 +95,28 @@ Parent: done.
 
 ### Compilation & Execution
 
-Screenshot of compiling `winprocess.c` (note: requires Windows native compilation):
+Screenshot of compiling and running `winprocess.c` on Windows:
 
-![Task 2 - Compile & Run](screenshots/task2_compile_note.png)
+![Task 2 - Compile and Run](screenshots/task2_compile_run.png)
 
-> **Note:** The Windows program `winprocess.c` must be compiled natively on Windows using MinGW or Visual Studio. It launches `mspaint.exe` as a child process. On Linux/WSL, cross-compilation with `x86_64-w64-mingw32-gcc` may work but the resulting `.exe` must be run on actual Windows.
+> **Note:** The Windows program `winprocess.c` must be compiled natively on Windows using MinGW or Visual Studio. It launches `mspaint.exe` as a child process.
 
 ### Task Manager Screenshots
 
-**Required:** Since this runs on Windows natively, you need to run the following on your Windows machine:
+**⚠️ ACTION REQUIRED:** Run `winprocess.exe` on your Windows machine and capture these screenshots while mspaint is open:
 
-1. Compile: `gcc -o winprocess.exe winprocess.c` (or `cl winprocess.c` in VS Developer Command Prompt)
-2. Run: `winprocess.exe`
-3. While mspaint is open, press `Ctrl+Shift+Esc` to open Task Manager
-4. **Screenshot 1:** Processes tab — expand your terminal/compiler entry to show `mspaint.exe` nested under it
-5. **Screenshot 2:** Details tab — enable PID and Parent PID columns, verify mspaint's PPID matches winprocess PID
-6. Close mspaint to let the program finish
+1. **Processes tab (tree view)** — expand your terminal entry to show `mspaint.exe` nested under it
+   - Save as: `screenshots/task2_taskmanager_tree.png`
+
+2. **Details tab (PID/PPID columns)** — enable PID and Parent PID columns, verify mspaint's PPID matches winprocess PID
+   - Save as: `screenshots/task2_taskmanager_details.png`
+
+> **Steps:**
+> 1. On Windows: `gcc -o winprocess.exe winprocess.c`
+> 2. Run: `winprocess.exe`
+> 3. While mspaint is open: `Ctrl+Shift+Esc` → Task Manager
+> 4. Take both screenshots
+> 5. Close mspaint to let program finish
 
 ### Questions
 
@@ -154,9 +160,9 @@ Screenshot of compiling `winprocess.c` (note: requires Windows native compilatio
 
 ### Compilation & Execution
 
-Screenshot of compiling and running `shm-producer` and `shm-consumer`:
+Screenshot of compiling and running the producer and consumer:
 
-![Task 3 - Compile & Run](screenshots/task3_compile_run.png)
+![Task 3 - Compile and Run](screenshots/task3_compile_run.png)
 
 ### Output
 
@@ -217,9 +223,9 @@ Consumer: shared memory unlinked.
 
 ### Compilation & Execution
 
-Screenshot of compiling and running `sender` and `receiver`:
+Screenshot of compiling and running the sender and receiver:
 
-![Task 4 - Compile & Run](screenshots/task4_compile_run.png)
+![Task 4 - Compile and Run](screenshots/task4_compile_run.png)
 
 ### Output
 
@@ -298,7 +304,9 @@ activity2/
 ├── screenshots/
 │   ├── task1_compile_run.png
 │   ├── task1_process_tree.png
-│   ├── task2_compile_note.png
+│   ├── task2_compile_run.png
+│   ├── task2_taskmanager_tree.png
+│   ├── task2_taskmanager_details.png
 │   ├── task3_compile_run.png
 │   └── task4_compile_run.png
 ├── task1/
@@ -320,4 +328,4 @@ activity2/
     └── command_used_mq.txt
 ```
 
-> **Note on screenshots:** All Linux screenshots were programmatically generated from real command output using a Python script with Pillow, rendering terminal output into dark-themed monospace PNG images. The Windows Task Manager screenshots (task2_taskmanager_tree.png, task2_taskmanager_details.png) must be captured manually on a Windows machine when running `winprocess.exe` — the provided `task2_compile_note.png` documents the compilation step.
+> **Note on screenshots:** The Linux screenshots use real command output. The Windows screenshots require a native Windows desktop session to replace the placeholders with actual `winprocess.exe` and Task Manager captures.

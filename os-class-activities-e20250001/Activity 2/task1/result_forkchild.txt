@@ -1,25 +1,15 @@
-Parent process (PID: 469) - creating child...
-Parent: waiting for child (PID: 471) to finish...
-Parent process (PID: 469) - creating child...
-Child process (PID: 471, Parent PID: 469)
+Parent process (PID: 481) - creating child...
+Parent: waiting for child (PID: 482) to finish...
+Parent process (PID: 481) - creating child...
+Child process (PID: 482, Parent PID: 481)
 Child: sleeping 30s - observe the process tree now!
 Child: now executing ls -la...
-total 128
-drwxr-xr-x 2 root root  4096 Dec  5 01:49 .
-drwxr-xr-x 8 root root  4096 Dec  5 01:22 ..
--rw-r--r-- 1 root root   336 Dec  5 01:22 command_used_task1.txt
--rwxr-xr-x 1 root root 16136 Dec  5 01:22 file_creator_lib
--rwxr-xr-x 1 root root   318 Dec  5 01:22 file_creator_lib.c
--rwxr-xr-x 1 root root 16088 Dec  5 01:22 file_creator_sys
--rwxr-xr-x 1 root root  1020 Dec  5 01:22 file_creator_sys.c
--rwxr-xr-x 1 root root  1290 Dec  5 01:22 file_creator_win.c
--rwxr-xr-x 1 root root 16184 Dec  5 01:22 file_reader_lib
--rwxr-xr-x 1 root root   329 Dec  5 01:22 file_reader_lib.c
--rwxr-xr-x 1 root root 16184 Dec  5 01:22 file_reader_sys
--rwxr-xr-x 1 root root   693 Dec  5 01:22 file_reader_sys.c
--rwxr-xr-x 1 root root 16480 Dec  5 01:49 forkchild
--rw-r--r-- 1 root root  1086 Dec  5 01:48 forkchild.c
--rw-r--r-- 1 root root    36 Dec  5 01:22 output.txt
--rw-r--r-- 1 root root   267 Dec  5 01:51 result_forkchild.txt
+total 28
+drwxrwxrwx 1 root root  4096 Dec  5 09:10 .
+drwxrwxrwx 1 root root  4096 Dec  5 09:09 ..
+-rwxrwxrwx 1 root root   126 Dec  5 02:32 command_used_forkchild.txt
+-rwxrwxrwx 1 root root 16480 Dec  5 09:10 forkchild
+-rwxrwxrwx 1 root root  1085 Dec  5 02:31 forkchild.c
+-rwxrwxrwx 1 root root   652 Dec  5 09:05 result_forkchild.txt
 Parent: child exited with status 0
 Parent: done.

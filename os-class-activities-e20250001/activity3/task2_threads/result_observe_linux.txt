@@ -1,0 +1,64 @@
+Found dir: /mnt/d/$School/Year4/OS/OS-GIC-e20250001/os-class-activities-e20250001/activity3/task2_threads
+PID: 485
+root         485     470     485  0    5 10:31 pts/0    00:00:00 ./threads_observe
+root         485     470     487  0    5 10:31 pts/0    00:00:00 ./threads_observe
+root         485     470     488  0    5 10:31 pts/0    00:00:00 ./threads_observe
+root         485     470     489  0    5 10:31 pts/0    00:00:00 ./threads_observe
+root         485     470     490  0    5 10:31 pts/0    00:00:00 ./threads_observe
+---
+    PID    SPID TTY          TIME CMD
+    485     485 pts/0    00:00:00 threads_observe
+    485     487 pts/0    00:00:00 threads_observe
+    485     488 pts/0    00:00:00 threads_observe
+    485     489 pts/0    00:00:00 threads_observe
+    485     490 pts/0    00:00:00 threads_observe
+---
+485
+487
+488
+489
+490
+---
+    PID     LWP NLWP PSR STAT COMMAND
+    485     485    5   8 Sl+  threads_observe
+    485     487    5  12 Sl+  threads_observe
+    485     488    5   9 Sl+  threads_observe
+    485     489    5   9 Sl+  threads_observe
+    485     490    5   9 Sl+  threads_observe
+---
+    PID    PPID PSR COMMAND
+      3       2   3 init-watcher
+      9       2  10 init
+    369       2  12 SessionLeader
+    372       2   7 login
+---
+    PID    PPID NLWP COMMAND
+      1       0    1 systemd
+      2       1    2 init-systemd(Ub
+      3       2    1  \_ init-watcher
+      9       2    2  \_ init
+    369       2    1  \_ SessionLeader
+    370     369    1  |   \_ Relay(371)
+    371     370    1  |       \_ bash
+    470     371    1  |           \_ observe_simple.
+    485     470    5  |               \_ threads_observe
+    501     470    1  |               \_ ps
+    502     470    1  |               \_ observe_simple.
+    372       2    1  \_ login
+    446     372    1      \_ bash
+     49       1    1 systemd-journal
+     81       1    1 systemd-resolve
+     89       1    1 systemd-udevd
+    108       1    1 chronyd-starter
+    245     108    1  \_ chronyd
+    272     245    1      \_ chronyd
+    109       1    1 cron
+    110       1    1 dbus-daemon
+    129       1    1 networkd-dispat
+    162       1    1 systemd-logind
+    200       1    8 wsl-pro-service
+    227       1    4 rsyslogd
+    237       1    1 agetty
+    246       1    2 unattended-upgr
+    415       1    1 systemd
+    417     415    1  \_ (sd-pam)

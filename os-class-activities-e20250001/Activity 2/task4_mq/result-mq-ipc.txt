@@ -1,3 +1,5 @@
+Sender: message sent to queue '/queue-chedthameanrith'
+Sender: message = "Hello from sender! This is message queue IPC."
 Receiver: message received from queue '/queue-chedthameanrith'
 Receiver: message = "Hello from sender! This is message queue IPC."
 Receiver: queue unlinked.
